@@ -8,4 +8,4 @@ CarpeDiem, the ultimate tool to seize the day!
 
 # .NET Tutorials
 
-* [Using TimeSpan Class](Using TimeSpan)
+* [TimeSpan Class](Using TimeSpan)
