@@ -2,5 +2,7 @@ TimeSpan is useful .NET class that can be used for calculations related to a tim
 
 Here is how to declare a TimeSpan object.
 
-`Dim tspn As New TimeSpan()`
+```vb
+Dim tspn As New TimeSpan()
+```
 
